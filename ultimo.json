@@ -1,742 +1,742 @@
 [
  {
-  "ora_utc": "2026-12-03 16:00:52",
+  "ora_utc": "2026-12-03 16:06:27",
   "simbolo": "US500",
-  "bid": 7385.7,
-  "offer": 7386.1,
-  "medio": 7385.9,
-  "variazione_pct": -0.09,
+  "bid": 7406.7,
+  "offer": 7407.1,
+  "medio": 7406.9,
+  "variazione_pct": 0.19,
   "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:52.860"
+  "aggiornato_utc": "2026-12-03T17:06:27.489"
  },
  {
-  "ora_utc": "2026-12-03 16:00:52",
+  "ora_utc": "2026-12-03 16:06:27",
   "simbolo": "US100",
-  "bid": 27583.3,
-  "offer": 27585.1,
-  "medio": 27584.2,
-  "variazione_pct": 0.92,
+  "bid": 27709.8,
+  "offer": 27711.6,
+  "medio": 27710.7,
+  "variazione_pct": 1.39,
   "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:53.147"
+  "aggiornato_utc": "2026-12-03T17:06:28.138"
  },
  {
-  "ora_utc": "2026-12-03 16:00:52",
+  "ora_utc": "2026-12-03 16:06:27",
   "simbolo": "US30",
-  "bid": 50991.8,
-  "offer": 50993.8,
-  "medio": 50992.8,
-  "variazione_pct": -0.25,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:53.363"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "VIX",
-  "bid": 19.79,
-  "offer": 19.93,
-  "medio": 19.86,
-  "variazione_pct": 1.54,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:35.170"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "GOLD",
-  "bid": 3750.08,
-  "offer": 3750.58,
-  "medio": 3750.33,
-  "variazione_pct": 2.46,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:53.597"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "BTCUSD",
-  "bid": 54527.1,
-  "offer": 54577.1,
-  "medio": 54552.1,
-  "variazione_pct": -7.69,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:53.918"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "EURUSD",
-  "bid": 1.0824,
-  "offer": 1.08247,
-  "medio": 1.0824,
-  "variazione_pct": -0.12,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:53.847"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "SPY",
-  "bid": 736.9,
-  "offer": 737.4,
-  "medio": 737.15,
-  "variazione_pct": -0.09,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:54.346"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "QQQ",
-  "bid": 671.19,
-  "offer": 671.64,
-  "medio": 671.415,
-  "variazione_pct": 0.93,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:54.656"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "XLV",
-  "bid": 181.2,
-  "offer": 181.53,
-  "medio": 181.365,
-  "variazione_pct": -1.33,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:54.183"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "TAN",
-  "bid": 39.45,
-  "offer": 39.71,
-  "medio": 39.58,
-  "variazione_pct": 2.39,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T16:57:55.830"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "XLE",
-  "bid": 63.0,
-  "offer": 63.19,
-  "medio": 63.095,
-  "variazione_pct": -0.97,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:54.552"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "XLF",
-  "bid": 56.27,
-  "offer": 56.44,
-  "medio": 56.355,
-  "variazione_pct": -1.44,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.447"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "SMH",
-  "bid": 468.59,
-  "offer": 469.1,
-  "medio": 468.845,
-  "variazione_pct": 3.25,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.521"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "ARKK",
-  "bid": 75.09,
-  "offer": 75.31,
-  "medio": 75.2,
-  "variazione_pct": 0.47,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.656"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "AAPL",
-  "bid": 344.55,
-  "offer": 344.86,
-  "medio": 344.705,
-  "variazione_pct": -1.76,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.879"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "MSFT",
-  "bid": 466.77,
-  "offer": 467.13,
-  "medio": 466.95,
-  "variazione_pct": -1.35,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.872"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "NVDA",
-  "bid": 150.65,
-  "offer": 150.98,
-  "medio": 150.815,
-  "variazione_pct": -0.46,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:56.329"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "AMD",
-  "bid": 484.8,
-  "offer": 485.27,
-  "medio": 485.035,
-  "variazione_pct": 6.06,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.122"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "AMZN",
-  "bid": 258.19,
-  "offer": 258.52,
-  "medio": 258.355,
-  "variazione_pct": -1.4,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:56.329"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "GOOGL",
-  "bid": 290.95,
-  "offer": 291.29,
-  "medio": 291.12,
+  "bid": 51096.3,
+  "offer": 51098.3,
+  "medio": 51097.3,
   "variazione_pct": -0.04,
   "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:56.795"
+  "aggiornato_utc": "2026-12-03T17:06:27.701"
  },
  {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "META",
-  "bid": 633.57,
-  "offer": 634.19,
-  "medio": 633.88,
-  "variazione_pct": -1.61,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:56.826"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "TSLA",
-  "bid": 425.19,
-  "offer": 425.6,
-  "medio": 425.395,
-  "variazione_pct": 0.13,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.916"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "AVGO",
-  "bid": 341.62,
-  "offer": 342.13,
-  "medio": 341.875,
-  "variazione_pct": 0.57,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.320"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "MU",
-  "bid": 760.93,
-  "offer": 761.63,
-  "medio": 761.28,
-  "variazione_pct": 6.14,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:57.707"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "PLTR",
-  "bid": 183.02,
-  "offer": 183.39,
-  "medio": 183.205,
-  "variazione_pct": 0.31,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:56.134"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "SMCI",
-  "bid": 26.15,
-  "offer": 26.24,
-  "medio": 26.195,
-  "variazione_pct": 2.39,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:57.705"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "NFLX",
-  "bid": 59.15,
-  "offer": 59.32,
-  "medio": 59.235,
-  "variazione_pct": -1.35,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:57.546"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "INTC",
-  "bid": 62.88,
-  "offer": 63.05,
-  "medio": 62.965,
-  "variazione_pct": 4.09,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:58.244"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "QCOM",
-  "bid": 167.16,
-  "offer": 167.52,
-  "medio": 167.34,
-  "variazione_pct": 0.64,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:58.549"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "ORCL",
-  "bid": 106.78,
-  "offer": 107.11,
-  "medio": 106.945,
-  "variazione_pct": 0.25,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:58.862"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "CRM",
-  "bid": 174.41,
-  "offer": 174.93,
-  "medio": 174.67,
-  "variazione_pct": 1.2,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:56.588"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "ADBE",
-  "bid": 216.42,
-  "offer": 216.89,
-  "medio": 216.655,
-  "variazione_pct": -1.65,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.354"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "COIN",
-  "bid": 100.66,
-  "offer": 100.97,
-  "medio": 100.815,
-  "variazione_pct": -6.05,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:59.309"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "MSTR",
-  "bid": 73.69,
-  "offer": 73.9,
-  "medio": 73.795,
-  "variazione_pct": -11.21,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:59.491"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "PYPL",
-  "bid": 57.87,
-  "offer": 58.05,
-  "medio": 57.96,
-  "variazione_pct": -1.4,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:55.437"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "STLA",
-  "bid": 3.42,
-  "offer": 3.45,
-  "medio": 3.435,
-  "variazione_pct": -5.52,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:24.642"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "HOOD",
-  "bid": 73.6,
-  "offer": 73.85,
-  "medio": 73.725,
-  "variazione_pct": -1.88,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:00.272"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "JPM",
-  "bid": 320.12,
-  "offer": 320.59,
-  "medio": 320.355,
-  "variazione_pct": -1.46,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:00.425"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "BAC",
-  "bid": 47.49,
-  "offer": 47.63,
-  "medio": 47.56,
-  "variazione_pct": -1.96,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:56.208"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "GS",
-  "bid": 843.85,
-  "offer": 845.04,
-  "medio": 844.445,
-  "variazione_pct": -0.34,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:00.240"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "V",
-  "bid": 429.23,
-  "offer": 429.66,
-  "medio": 429.445,
-  "variazione_pct": -0.5,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:01.616"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "MA",
-  "bid": 661.89,
-  "offer": 662.8,
-  "medio": 662.345,
-  "variazione_pct": -1.5,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:01.058"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "PFE",
-  "bid": 28.11,
-  "offer": 28.21,
-  "medio": 28.16,
-  "variazione_pct": -1.54,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:01.981"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "LLY",
-  "bid": 1376.06,
-  "offer": 1377.33,
-  "medio": 1376.695,
-  "variazione_pct": -2.45,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:02.695"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "JNJ",
-  "bid": 262.87,
-  "offer": 263.28,
-  "medio": 263.075,
-  "variazione_pct": -1.68,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:01.763"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "MRNA",
-  "bid": 235.62,
-  "offer": 236.1,
-  "medio": 235.86,
-  "variazione_pct": -6.22,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:03.032"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "XOM",
-  "bid": 161.59,
-  "offer": 161.92,
-  "medio": 161.755,
-  "variazione_pct": -0.53,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:02.208"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "CVX",
-  "bid": 213.02,
-  "offer": 213.36,
-  "medio": 213.19,
-  "variazione_pct": -0.34,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:02.171"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "KO",
-  "bid": 3751.24,
-  "offer": 3751.74,
-  "medio": 3751.49,
-  "variazione_pct": 2.49,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:03.741"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "PEP",
-  "bid": 139.13,
-  "offer": 139.45,
-  "medio": 139.29,
-  "variazione_pct": -1.4,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:03.802"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "MCD",
-  "bid": 276.93,
-  "offer": 277.34,
-  "medio": 277.135,
-  "variazione_pct": -0.49,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:57.112"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "WMT",
-  "bid": 125.68,
-  "offer": 126.01,
-  "medio": 125.845,
-  "variazione_pct": -0.64,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:03.170"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "COST",
-  "bid": 1097.29,
-  "offer": 1098.48,
-  "medio": 1097.885,
-  "variazione_pct": 1.03,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:03.644"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "DIS",
-  "bid": 130.1,
-  "offer": 130.46,
-  "medio": 130.28,
-  "variazione_pct": -0.59,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:03.983"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "NKE",
-  "bid": 34.91,
-  "offer": 35.02,
-  "medio": 34.965,
-  "variazione_pct": -1.38,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:56.722"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "RACE",
-  "bid": 396.37,
-  "offer": 396.85,
-  "medio": 396.61,
-  "variazione_pct": -1.18,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:03.694"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "BA",
-  "bid": 9.448,
-  "offer": 9.487,
-  "medio": 9.4675,
-  "variazione_pct": 1.29,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T16:54:55.319"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "CAT",
-  "bid": 600.21,
-  "offer": 601.19,
-  "medio": 600.7,
-  "variazione_pct": 2.46,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:02.652"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "XYZ",
-  "bid": 98.86,
-  "offer": 99.18,
-  "medio": 99.02,
-  "variazione_pct": 0.91,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:57.288"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "GM",
-  "bid": 80.2,
-  "offer": 80.47,
-  "medio": 80.335,
-  "variazione_pct": -1.88,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:01.168"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "FSLR",
-  "bid": 154.0,
-  "offer": 154.57,
-  "medio": 154.285,
-  "variazione_pct": 1.51,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:00.936"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "ENPH",
-  "bid": 22.47,
-  "offer": 22.57,
-  "medio": 22.52,
-  "variazione_pct": 0.49,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:56.797"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "TQQQ",
-  "bid": 53.42,
-  "offer": 53.59,
-  "medio": 53.505,
-  "variazione_pct": 2.87,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:06.500"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "SOXL",
-  "bid": 47.11,
-  "offer": 47.24,
-  "medio": 47.175,
-  "variazione_pct": 13.05,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:06.858"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "SPXL",
-  "bid": 242.53,
-  "offer": 242.92,
-  "medio": 242.725,
-  "variazione_pct": -0.18,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:06.955"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "UPRO",
-  "bid": 126.66,
-  "offer": 127.0,
-  "medio": 126.83,
-  "variazione_pct": -0.12,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:07.249"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "FNGU",
-  "bid": 31.22,
-  "offer": 31.33,
-  "medio": 31.275,
-  "variazione_pct": 1.43,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:06.903"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "BULZ",
-  "bid": 0.006184,
-  "offer": 0.006246,
-  "medio": 0.0062,
-  "variazione_pct": -4.52,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:00:50.000"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "TSLL",
-  "bid": 54470.05,
-  "offer": 54520.05,
-  "medio": 54495.05,
-  "variazione_pct": -7.78,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:07.836"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "NVDL",
-  "bid": 150.83,
-  "offer": 151.15,
-  "medio": 150.99,
-  "variazione_pct": -0.34,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:08.031"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "SQQQ",
-  "bid": 41.46,
-  "offer": 41.59,
-  "medio": 41.525,
-  "variazione_pct": -2.81,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:08.135"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "SOXS",
-  "bid": 47.11,
-  "offer": 47.24,
-  "medio": 47.175,
-  "variazione_pct": 13.05,
-  "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:08.354"
- },
- {
-  "ora_utc": "2026-12-03 16:00:52",
-  "simbolo": "SPXS",
-  "bid": 26.63,
-  "offer": 26.72,
-  "medio": 26.675,
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "VIX",
+  "bid": 19.54,
+  "offer": 19.68,
+  "medio": 19.61,
   "variazione_pct": 0.26,
   "stato_mercato": "TRADEABLE",
-  "aggiornato_utc": "2026-12-03T17:01:08.625"
+  "aggiornato_utc": "2026-12-03T17:06:16.281"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "GOLD",
+  "bid": 3765.61,
+  "offer": 3766.11,
+  "medio": 3765.86,
+  "variazione_pct": 2.89,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:28.649"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "BTCUSD",
+  "bid": 54789.1,
+  "offer": 54839.1,
+  "medio": 54814.1,
+  "variazione_pct": -7.24,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:28.828"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "EURUSD",
+  "bid": 1.08299,
+  "offer": 1.08306,
+  "medio": 1.083,
+  "variazione_pct": -0.07,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:29.037"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "SPY",
+  "bid": 739.04,
+  "offer": 739.52,
+  "medio": 739.28,
+  "variazione_pct": 0.2,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:29.296"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "QQQ",
+  "bid": 674.25,
+  "offer": 674.71,
+  "medio": 674.48,
+  "variazione_pct": 1.39,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:29.417"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "XLV",
+  "bid": 181.27,
+  "offer": 181.6,
+  "medio": 181.435,
+  "variazione_pct": -1.3,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:29.423"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "TAN",
+  "bid": 39.72,
+  "offer": 39.88,
+  "medio": 39.8,
+  "variazione_pct": 3.09,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:05:40.031"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "XLE",
+  "bid": 63.02,
+  "offer": 63.21,
+  "medio": 63.115,
+  "variazione_pct": -0.94,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:28.639"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "XLF",
+  "bid": 56.33,
+  "offer": 56.5,
+  "medio": 56.415,
+  "variazione_pct": -1.33,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:22.731"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "SMH",
+  "bid": 473.11,
+  "offer": 473.64,
+  "medio": 473.375,
+  "variazione_pct": 4.24,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:30.458"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "ARKK",
+  "bid": 75.44,
+  "offer": 75.66,
+  "medio": 75.55,
+  "variazione_pct": 0.94,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:30.551"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "AAPL",
+  "bid": 345.29,
+  "offer": 345.64,
+  "medio": 345.465,
+  "variazione_pct": -1.55,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:30.755"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "MSFT",
+  "bid": 467.53,
+  "offer": 467.93,
+  "medio": 467.73,
+  "variazione_pct": -1.19,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:30.976"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "NVDA",
+  "bid": 151.81,
+  "offer": 152.13,
+  "medio": 151.97,
+  "variazione_pct": 0.3,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:31.209"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "AMD",
+  "bid": 489.49,
+  "offer": 490.01,
+  "medio": 489.75,
+  "variazione_pct": 7.08,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:31.169"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "AMZN",
+  "bid": 259.2,
+  "offer": 259.56,
+  "medio": 259.38,
+  "variazione_pct": -1.01,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:31.177"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "GOOGL",
+  "bid": 291.5,
+  "offer": 291.83,
+  "medio": 291.665,
+  "variazione_pct": 0.15,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:31.388"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "META",
+  "bid": 635.61,
+  "offer": 636.39,
+  "medio": 636.0,
+  "variazione_pct": -1.3,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:27.929"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "TSLA",
+  "bid": 426.45,
+  "offer": 426.95,
+  "medio": 426.7,
+  "variazione_pct": 0.43,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:32.024"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "AVGO",
+  "bid": 344.54,
+  "offer": 345.12,
+  "medio": 344.83,
+  "variazione_pct": 1.42,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:30.691"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "MU",
+  "bid": 769.75,
+  "offer": 770.5,
+  "medio": 770.125,
+  "variazione_pct": 7.38,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:32.492"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "PLTR",
+  "bid": 183.45,
+  "offer": 183.79,
+  "medio": 183.62,
+  "variazione_pct": 0.55,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:32.118"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "SMCI",
+  "bid": 26.44,
+  "offer": 26.53,
+  "medio": 26.485,
+  "variazione_pct": 3.52,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:32.139"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "NFLX",
+  "bid": 59.14,
+  "offer": 59.31,
+  "medio": 59.225,
+  "variazione_pct": -1.37,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:32.720"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "INTC",
+  "bid": 63.6,
+  "offer": 63.78,
+  "medio": 63.69,
+  "variazione_pct": 5.28,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:32.844"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "QCOM",
+  "bid": 168.83,
+  "offer": 169.23,
+  "medio": 169.03,
+  "variazione_pct": 1.65,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:33.154"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "ORCL",
+  "bid": 107.82,
+  "offer": 108.17,
+  "medio": 107.995,
+  "variazione_pct": 1.23,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:33.609"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "CRM",
+  "bid": 174.65,
+  "offer": 175.02,
+  "medio": 174.835,
+  "variazione_pct": 1.33,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:33.757"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "ADBE",
+  "bid": 216.84,
+  "offer": 217.27,
+  "medio": 217.055,
+  "variazione_pct": -1.46,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:33.784"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "COIN",
+  "bid": 101.31,
+  "offer": 101.6,
+  "medio": 101.455,
+  "variazione_pct": -5.44,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:33.987"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "MSTR",
+  "bid": 74.69,
+  "offer": 74.93,
+  "medio": 74.81,
+  "variazione_pct": -10.0,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:34.440"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "PYPL",
+  "bid": 58.01,
+  "offer": 58.19,
+  "medio": 58.1,
+  "variazione_pct": -1.16,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:33.112"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "STLA",
+  "bid": 3.43,
+  "offer": 3.46,
+  "medio": 3.445,
+  "variazione_pct": -5.25,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:20.707"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "HOOD",
+  "bid": 74.02,
+  "offer": 74.26,
+  "medio": 74.14,
+  "variazione_pct": -1.32,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.111"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "JPM",
+  "bid": 320.75,
+  "offer": 321.23,
+  "medio": 320.99,
+  "variazione_pct": -1.26,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.043"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "BAC",
+  "bid": 47.52,
+  "offer": 47.66,
+  "medio": 47.59,
+  "variazione_pct": -1.9,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.377"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "GS",
+  "bid": 847.04,
+  "offer": 848.25,
+  "medio": 847.645,
+  "variazione_pct": 0.04,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.661"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "V",
+  "bid": 429.65,
+  "offer": 430.01,
+  "medio": 429.83,
+  "variazione_pct": -0.4,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.397"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "MA",
+  "bid": 662.43,
+  "offer": 663.28,
+  "medio": 662.855,
+  "variazione_pct": -1.42,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.982"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "PFE",
+  "bid": 28.04,
+  "offer": 28.13,
+  "medio": 28.085,
+  "variazione_pct": -1.79,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:33.774"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "LLY",
+  "bid": 1376.83,
+  "offer": 1378.29,
+  "medio": 1377.56,
+  "variazione_pct": -2.4,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.955"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "JNJ",
+  "bid": 262.78,
+  "offer": 263.16,
+  "medio": 262.97,
+  "variazione_pct": -1.71,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:36.359"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "MRNA",
+  "bid": 235.93,
+  "offer": 236.6,
+  "medio": 236.265,
+  "variazione_pct": -6.1,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.667"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "XOM",
+  "bid": 161.5,
+  "offer": 161.82,
+  "medio": 161.66,
+  "variazione_pct": -0.58,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:36.654"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "CVX",
+  "bid": 213.12,
+  "offer": 213.47,
+  "medio": 213.295,
+  "variazione_pct": -0.29,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:36.325"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "KO",
+  "bid": 3765.56,
+  "offer": 3766.06,
+  "medio": 3765.81,
+  "variazione_pct": 2.89,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:37.395"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "PEP",
+  "bid": 139.03,
+  "offer": 139.49,
+  "medio": 139.26,
+  "variazione_pct": -1.47,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:37.494"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "MCD",
+  "bid": 277.04,
+  "offer": 277.47,
+  "medio": 277.255,
+  "variazione_pct": -0.45,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:33.343"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "WMT",
+  "bid": 125.73,
+  "offer": 126.06,
+  "medio": 125.895,
+  "variazione_pct": -0.6,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:37.978"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "COST",
+  "bid": 1097.72,
+  "offer": 1098.9,
+  "medio": 1098.31,
+  "variazione_pct": 1.07,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.657"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "DIS",
+  "bid": 130.03,
+  "offer": 130.36,
+  "medio": 130.195,
+  "variazione_pct": -0.64,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.563"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "NKE",
+  "bid": 34.92,
+  "offer": 35.03,
+  "medio": 34.975,
+  "variazione_pct": -1.36,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:28.607"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "RACE",
+  "bid": 397.04,
+  "offer": 398.18,
+  "medio": 397.61,
+  "variazione_pct": -1.01,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:32.447"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "BA",
+  "bid": 9.453,
+  "offer": 9.492,
+  "medio": 9.4725,
+  "variazione_pct": 1.34,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:00.550"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "CAT",
+  "bid": 603.85,
+  "offer": 604.92,
+  "medio": 604.385,
+  "variazione_pct": 3.08,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:38.075"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "XYZ",
+  "bid": 99.05,
+  "offer": 99.43,
+  "medio": 99.24,
+  "variazione_pct": 1.1,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:35.117"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "GM",
+  "bid": 80.47,
+  "offer": 80.74,
+  "medio": 80.605,
+  "variazione_pct": -1.55,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:38.931"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "FSLR",
+  "bid": 154.72,
+  "offer": 155.22,
+  "medio": 154.97,
+  "variazione_pct": 1.98,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:37.029"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "ENPH",
+  "bid": 22.66,
+  "offer": 22.75,
+  "medio": 22.705,
+  "variazione_pct": 1.34,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:14.047"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "TQQQ",
+  "bid": 54.06,
+  "offer": 54.23,
+  "medio": 54.145,
+  "variazione_pct": 4.1,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:39.649"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "SOXL",
+  "bid": 48.36,
+  "offer": 48.51,
+  "medio": 48.435,
+  "variazione_pct": 16.05,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:40.289"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "SPXL",
+  "bid": 244.28,
+  "offer": 244.67,
+  "medio": 244.475,
+  "variazione_pct": 0.54,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:40.389"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "UPRO",
+  "bid": 127.58,
+  "offer": 127.91,
+  "medio": 127.745,
+  "variazione_pct": 0.61,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:40.559"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "FNGU",
+  "bid": 30.89,
+  "offer": 31.01,
+  "medio": 30.95,
+  "variazione_pct": 0.36,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:39.689"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "BULZ",
+  "bid": 0.006173,
+  "offer": 0.006235,
+  "medio": 0.0062,
+  "variazione_pct": -4.69,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:13.799"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "TSLL",
+  "bid": 54826.8,
+  "offer": 54876.8,
+  "medio": 54851.8,
+  "variazione_pct": -7.18,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:41.170"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "NVDL",
+  "bid": 151.87,
+  "offer": 152.2,
+  "medio": 152.035,
+  "variazione_pct": 0.34,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:41.376"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "SQQQ",
+  "bid": 40.94,
+  "offer": 41.07,
+  "medio": 41.005,
+  "variazione_pct": -4.03,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:41.575"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "SOXS",
+  "bid": 48.41,
+  "offer": 48.57,
+  "medio": 48.49,
+  "variazione_pct": 16.17,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:41.772"
+ },
+ {
+  "ora_utc": "2026-12-03 16:06:27",
+  "simbolo": "SPXS",
+  "bid": 26.45,
+  "offer": 26.54,
+  "medio": 26.495,
+  "variazione_pct": -0.41,
+  "stato_mercato": "TRADEABLE",
+  "aggiornato_utc": "2026-12-03T17:06:38.468"
  }
 ]
